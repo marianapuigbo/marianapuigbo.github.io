@@ -80,6 +80,7 @@
         "<li><span>Certifications</span>Adobe CC (ARTS) · Design Accessibility, Mobile Design, HTML for Designers (Uxcel)</li>",
       "info.contact": "Contact",
       "info.cv": "Download CV ↓",
+      "info.cvFile": "assets/cv-en.pdf",
       "info.portraitAlt": "Portrait of Mariana Puigbo",
     },
 
@@ -151,6 +152,7 @@
         "<li><span>Certificaciones</span>Adobe CC (ARTS) · Design Accessibility, Mobile Design, HTML for Designers (Uxcel)</li>",
       "info.contact": "Contacto",
       "info.cv": "Descargar CV ↓",
+      "info.cvFile": "assets/cv-es.pdf",
       "info.portraitAlt": "Retrato de Mariana Puigbo",
     },
   };
@@ -176,6 +178,7 @@
   function apply() {
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = s(el.dataset.i18n)));
+    document.querySelectorAll("[data-i18n-href]").forEach((el) => (el.href = s(el.dataset.i18nHref)));
     document.querySelectorAll("[data-i18n-alt]").forEach((el) => (el.alt = s(el.dataset.i18nAlt)));
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", s(el.dataset.i18nAria)));
     const page = document.body.dataset.page;
