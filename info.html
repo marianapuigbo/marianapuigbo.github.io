@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Info — Mariana Puigbo</title>
+  <meta name="description" content="About Mariana Puigbo: experience, skills and contact.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mariana Puigbo — UX/UI & Brand Designer">
+  <meta property="og:description" content="Portfolio of Mariana Puigbo: UX/UI, product design, branding and graphic design.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="info">
+
+  <header class="site-header">
+    <a class="site-header__role" href="index.html" data-i18n="header.role">UX/UI &amp; Brand Designer</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" data-i18n="nav.index">Portfolio</a>
+      <a href="info.html" aria-current="page" data-i18n="nav.info">Info</a>
+    </nav>
+    <div class="site-header__end">
+      <a class="site-header__mail" href="mailto:mari.puigbo@gmail.com">mari.puigbo@gmail.com</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="info">
+    <section class="info__intro">
+      <span class="info__arrow" aria-hidden="true">↘</span>
+      <h1 class="info__statement" data-i18n="info.statement"></h1>
+    </section>
+
+    <section class="info__body">
+      <div class="info__side">
+        <figure class="info__portrait">
+          <img src="img/retrato.jpg" alt="Portrait of Mariana Puigbo" data-i18n-alt="info.portraitAlt">
+        </figure>
+        <!-- Hand-drawn doodle under the photo -->
+        <svg class="info__doodle" viewBox="0 0 380 120" fill="none" stroke="currentColor" stroke-width="2.6"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 82 C 40 62, 120 52, 200 58 S 288 74, 316 62 C 344 50, 342 14, 318 16 C 292 18, 294 62, 330 72 C 350 78, 366 70, 376 60" />
+        </svg>
+      </div>
+
+      <div class="info__bio">
+        <span class="label" data-i18n="info.about"></span>
+        <p data-i18n="info.bio1"></p>
+        <p data-i18n="info.bio2"></p>
+        <p data-i18n="info.bio3"></p>
+      </div>
+    </section>
+
+    <section class="info__cols">
+      <div>
+        <span class="label" data-i18n="info.skills"></span>
+        <ul data-i18n="info.skillsList"></ul>
+        <span class="label info__sublabel" data-i18n="info.tools"></span>
+        <ul data-i18n="info.toolsList"></ul>
+      </div>
+
+      <div>
+        <span class="label" data-i18n="info.soft"></span>
+        <ul data-i18n="info.softList"></ul>
+        <span class="label info__sublabel" data-i18n="info.languages"></span>
+        <ul data-i18n="info.languagesList"></ul>
+      </div>
+
+      <div>
+        <span class="label" data-i18n="info.experience"></span>
+        <ul class="timeline" data-i18n="info.experienceList"></ul>
+        <span class="label info__sublabel" data-i18n="info.education"></span>
+        <ul class="timeline" data-i18n="info.educationList"></ul>
+      </div>
+
+      <div>
+        <span class="label" data-i18n="info.contact"></span>
+        <ul>
+          <li><a href="mailto:mari.puigbo@gmail.com">mari.puigbo@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/mariana-puigb%C3%B3-guarnieri-80b85418b/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="assets/cv.pdf" target="_blank" rel="noopener" data-i18n="info.cv">Download CV ↓</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Mariana Puigbo</span>
+    <a href="index.html" class="to-top" data-i18n="footer.work">← See work</a>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

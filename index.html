@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mariana Puigbo — UX/UI & Brand Designer</title>
+  <meta name="description" content="Portfolio of Mariana Puigbo: UX/UI, product design, branding and graphic design.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mariana Puigbo — UX/UI & Brand Designer">
+  <meta property="og:description" content="Portfolio of Mariana Puigbo: UX/UI, product design, branding and graphic design.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="index">
+
+  <header class="site-header">
+    <a class="site-header__role" href="index.html" data-i18n="header.role">UX/UI &amp; Brand Designer</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page" data-i18n="nav.index">Portfolio</a>
+      <a href="info.html" data-i18n="nav.info">Info</a>
+    </nav>
+    <div class="site-header__end">
+      <a class="site-header__mail" href="mailto:mari.puigbo@gmail.com">mari.puigbo@gmail.com</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero__title">Mariana Puigbo<span class="hero__deg">°</span></h1>
+      <p class="hero__intro" data-i18n="hero.intro"></p>
+      <ul class="hero__social">
+        <li><a href="https://www.linkedin.com/in/mariana-puigb%C3%B3-guarnieri-80b85418b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.behance.net/marianapuigbo" target="_blank" rel="noopener">Behance</a></li>
+      </ul>
+    </section>
+
+    <section class="works" id="works" aria-labelledby="works-title">
+      <div class="works__head">
+        <h2 id="works-title" class="works__title"><span data-i18n="works.title">Selected Works</span><sup id="works-count"></sup></h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+          <button class="filter" data-filter="ux" aria-pressed="false" data-i18n="filter.ux">UX/UI</button>
+          <button class="filter" data-filter="branding" aria-pressed="false" data-i18n="filter.branding">Branding</button>
+          <button class="filter" data-filter="graphic" aria-pressed="false" data-i18n="filter.graphic">Graphic</button>
+        </div>
+      </div>
+
+      <!-- The project opens here when a thumbnail is clicked -->
+      <div class="panel" id="panel">
+        <div class="panel__inner" id="panel-inner"></div>
+      </div>
+
+      <ul class="grid" id="grid"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Mariana Puigbo</span>
+    <a href="#" class="to-top" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
