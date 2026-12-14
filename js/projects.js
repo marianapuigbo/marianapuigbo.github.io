@@ -97,6 +97,7 @@ const PROJECTS = [
       },
       {
         type: "row",
+        mobile: "stack",
         rounded: true,
         images: [
           { src: "img/apothekary/banner-vogue.jpg", ratio: "2000 / 779" },
@@ -328,6 +329,7 @@ const PROJECTS = [
     blocks: [
       {
         type: "row",
+        mobile: "stack",
         images: [
           { src: "img/luxecare/uniform.jpg", ratio: "1200 / 1797" },
           { src: "img/luxecare/posters.jpg", ratio: "1600 / 1663" },
@@ -410,6 +412,7 @@ const PROJECTS = [
     blocks: [
       {
         type: "row",
+        mobile: "stack",
         images: [
           { src: "img/tuily/hero.jpg", ratio: "2000 / 1125" },
           { src: "img/tuily/app-screens.jpg", ratio: "1600 / 1431" },
@@ -479,6 +482,7 @@ const PROJECTS = [
     blocks: [
       {
         type: "split",
+        mobileMediaFirst: true,
         images: [{ src: "img/fcc/kids.jpg", ratio: "1422 / 842" }],
         title: { en: "Why it mattered", es: "Por qué importaba" },
         text: {
@@ -497,6 +501,8 @@ const PROJECTS = [
       },
       {
         type: "row",
+        mobile: "feature",
+        feature: 0,
         rounded: true,
         images: [
           { src: "img/fcc/responsive-1200.jpg", ratio: "1754 / 1140" },

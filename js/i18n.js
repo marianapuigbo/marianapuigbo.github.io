@@ -42,7 +42,8 @@
       "p.view": "View project:",
       "p.options": "Design options",
       "p.scrollHint": "Hover to scroll ↓",
-      "p.scrollHintTouch": "Scroll ↓",
+      "p.scrollHintTouch": "Tap to scroll ↓",
+      "p.scrollHintBack": "Tap to go back ↑",
 
       // info
       "info.statement":
@@ -115,7 +116,8 @@
       "p.view": "Ver proyecto:",
       "p.options": "Opciones de diseño",
       "p.scrollHint": "Pasa el cursor ↓",
-      "p.scrollHintTouch": "Desliza ↓",
+      "p.scrollHintTouch": "Toca para ver más ↓",
+      "p.scrollHintBack": "Toca para volver ↑",
 
       "info.statement":
         "Productos digitales, marcas, experiencias, piezas impresas. El diseño tiene muchas formas, pero mi objetivo siempre es el mismo: encontrar la solución adecuada.",
@@ -186,6 +188,7 @@
     const root = document.documentElement.style;
     root.setProperty("--scroll-hint", JSON.stringify(s("p.scrollHint")));
     root.setProperty("--scroll-hint-touch", JSON.stringify(s("p.scrollHintTouch")));
+    root.setProperty("--scroll-hint-back", JSON.stringify(s("p.scrollHintBack")));
     document.querySelectorAll("[data-lang]").forEach((b) => {
       const on = b.dataset.lang === lang;
       b.classList.toggle("is-active", on);

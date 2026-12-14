@@ -159,7 +159,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   gap: var(--gap);
   padding-bottom: clamp(64px, 8vw, 120px);
 }
-.card__btn { display: block; width: 100%; text-align: left; position: relative; }
+.card__btn { display: block; width: 100%; text-align: left; position: relative; overflow: hidden; }
 .card__media {
   display: block;
   aspect-ratio: 1 / 1;
@@ -184,7 +184,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   transition: opacity 0.35s, transform 0.35s var(--ease);
 }
 .card__title { font-weight: 500; }
-.card__cat { opacity: 0.8; white-space: nowrap; }
+.card__cat { opacity: 0.8; text-align: right; }
 .card__btn:hover .card__info,
 .card__btn:focus-visible .card__info { opacity: 1; transform: none; }
 
@@ -367,10 +367,14 @@ video { display: block; width: 100%; height: 100%; object-fit: cover; }
 }
 .compare-tab:hover { color: var(--fg); border-color: var(--fg); }
 .compare-tab.is-active { color: var(--bg); background: var(--fg); border-color: var(--fg); }
+/* Touch screens: tap the screenshot to scroll it (tap again to go back up) */
 @media (hover: none) {
-  .is-scroll figure { overflow-y: auto; }
-  .is-scroll img { height: auto; }
-  .is-scroll figure::after { content: var(--scroll-hint-touch, "Scroll ↓"); }
+  .is-scroll figure { cursor: pointer; }
+  .is-scroll figure:hover img { object-position: top; }
+  .is-scroll figure.is-scrolled img { object-position: bottom; }
+  .is-scroll figure::after { content: var(--scroll-hint-touch, "Tap to scroll ↓"); }
+  .is-scroll figure:hover::after { opacity: 1; }
+  .is-scroll figure.is-scrolled::after { content: var(--scroll-hint-back, "Tap to go back ↑"); }
 }
 
 /* Image + text sections sit inset, like an annotation within the flow */
@@ -493,6 +497,7 @@ video { display: block; width: 100%; height: 100%; object-fit: cover; }
   .project__split.is-reverse > :first-child { order: 0; }
   /* On mobile the text of an image + text section always comes first */
   .project__split .project__split-text { order: -1; padding: 0 0 20px; }
+  .project__split.is-m-media-first .project__split-text { order: 2; padding: 20px 0 0; }
 
   /* Pair that becomes a swipe carousel on mobile (about 1.5 images visible) */
   .project__pair.is-m-scroll {

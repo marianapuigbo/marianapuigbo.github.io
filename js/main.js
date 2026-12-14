@@ -117,7 +117,7 @@
     if (b.type === "banner") return `<figure class="project__banner">${mediaHTML(b.image || b.video, p)}</figure>`;
     if (b.type === "text") return `<div class="project__note">${label}<p>${esc(T(b.text))}</p></div>`;
     if (b.type === "split")
-      return `<div class="project__split${b.wide ? " is-wide" : ""}${b.reverse ? " is-reverse" : ""}"${style}>
+      return `<div class="project__split${b.wide ? " is-wide" : ""}${b.reverse ? " is-reverse" : ""}${b.mobileMediaFirst ? " is-m-media-first" : ""}"${style}>
         ${b.slider ? sliderHTML(b.images || [], p)
           : b.gallery ? `<div class="project__carousel is-two">
               <div class="carousel__track" tabindex="0">
@@ -340,6 +340,9 @@
   });
 
   panel.addEventListener("click", (e) => {
+    const shot = e.target.closest(".is-scroll figure:not(.no-scroll)");
+    if (shot && window.matchMedia("(hover: none)").matches) shot.classList.toggle("is-scrolled");
+
     const btn = e.target.closest("[data-action]");
     if (!btn) return;
     if (btn.dataset.action === "close") closeProject();
