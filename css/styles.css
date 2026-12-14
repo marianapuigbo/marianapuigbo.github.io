@@ -368,7 +368,7 @@ video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .compare-tab:hover { color: var(--fg); border-color: var(--fg); }
 .compare-tab.is-active { color: var(--bg); background: var(--fg); border-color: var(--fg); }
 /* Touch screens: tap the screenshot to scroll it (tap again to go back up) */
-@media (hover: none) {
+@media (hover: none), (max-width: 560px) {
   .is-scroll figure { cursor: pointer; }
   .is-scroll figure:hover img { object-position: top; }
   .is-scroll figure.is-scrolled img { object-position: bottom; }

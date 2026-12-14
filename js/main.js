@@ -341,7 +341,7 @@
 
   panel.addEventListener("click", (e) => {
     const shot = e.target.closest(".is-scroll figure:not(.no-scroll)");
-    if (shot && window.matchMedia("(hover: none)").matches) shot.classList.toggle("is-scrolled");
+    if (shot && window.matchMedia("(hover: none), (max-width: 560px)").matches) shot.classList.toggle("is-scrolled");
 
     const btn = e.target.closest("[data-action]");
     if (!btn) return;

@@ -171,6 +171,7 @@ const PROJECTS = [
     blocks: [
       {
         type: "row",
+        mobile: "stack",
         images: [
           { src: "img/noriko/hero.jpg", ratio: "2000 / 1725" },
           { src: "img/noriko/app-screens.jpg", ratio: "1400 / 1440" },
